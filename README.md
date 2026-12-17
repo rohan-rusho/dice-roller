@@ -4,6 +4,8 @@ A free online dice roller for tabletop games. Roll 1–6 dice in d4, d6, d8,
 d10, d12 or d20, with a tumbling roll animation, a total, and a full roll
 history saved in your browser.
 
+**Try it live:** https://rohan-rusho.github.io/dice-roller/
+
 ## Features
 
 - **Full die set** — d4, d6, d8, d10, d12, d20
